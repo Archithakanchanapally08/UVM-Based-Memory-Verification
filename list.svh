@@ -1,0 +1,17 @@
+//`timescale 1ns/1ps--> for synopsys.
+`include "uvm_pkg.sv"
+import uvm_pkg::*;
+`include "memory.v"
+`include "common.sv"
+`include "uvm_interface.sv"
+`include "uvm_tx.sv"
+`include "seq_lib.sv"
+`include "uvm_sequencer.sv"
+`include "uvm_driver.sv"
+`include "uvm_monitor.sv"
+`include "uvm_coverage.sv"
+`include "uvm_agent.sv"
+`include "uvm_scoreboard.sv"
+`include "uvm_environment.sv"
+`include "base_test_lib.sv"
+`include "top.sv"
